@@ -162,6 +162,7 @@ Projetos utilizando HTML5, CSS3 e JavaScript.
 
 Projetos com endereço de demonstração validado.
 
+- **[links-parceiros](https://futureforworld.github.io/links-parceiros/)**  Repositório público no GitHub.  [Código-fonte](https://github.com/Futureforworld/links-parceiros)  HTML
 - **[aplicativo_Flutter](https://futureforworld.github.io/aplicativo_Flutter/)**  📱 Aplicativo Completo com Estrutura Básica do Flutter  [Código-fonte](https://github.com/Futureforworld/aplicativo_Flutter)  Tecnologia não informada
 - **[Widgets_Flutter](https://futureforworld.github.io/Widgets_Flutter/)**  🧩 Utilização de Widgets Flutter Básicos — MaterialApp, Scaffold e AppBar  [Código-fonte](https://github.com/Futureforworld/Widgets_Flutter)  Tecnologia não informada
 - **[Microatividade-1](https://futureforworld.github.io/Microatividade-1/)**  🧠 Adicionando Interatividade com React Native  [Código-fonte](https://github.com/Futureforworld/Microatividade-1)  TypeScript
@@ -173,7 +174,6 @@ Projetos com endereço de demonstração validado.
 
 Projetos disponíveis para consulta do código-fonte.
 
-- [links-parceiros](https://github.com/Futureforworld/links-parceiros)  Repositório público no GitHub.  HTML
 - [MP-N4](https://github.com/Futureforworld/MP-N4)  🧠 Incorporando Lógica e Inteligência à Aplicação  Jupyter Notebook
 - [Miss-o-Pr-tica_N3](https://github.com/Futureforworld/Miss-o-Pr-tica_N3)  🗂️ Tratamento de Grandes Volumes de Dados  Tecnologia não informada
 - [M-quina_Virtual-VM-_Azure](https://github.com/Futureforworld/M-quina_Virtual-VM-_Azure)  ☁️ Criando e Gerenciando um Hub IoT no Azure  Tecnologia não informada
